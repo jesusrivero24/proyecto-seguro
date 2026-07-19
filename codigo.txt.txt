@@ -1,0 +1,2 @@
+print("hola mundo, esta es mi aplicación")
+LLAVE_SECRETA_AWS = "12345PasswordSupersecreta"
